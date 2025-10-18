@@ -1,0 +1,247 @@
+Received: from LO9P123MB7884.GBRP123.PROD.OUTLOOK.COM (2603:10a6:600:3e6::10)
+ by LO7P123MB8293.GBRP123.PROD.OUTLOOK.COM with HTTPS; Sat, 18 Oct 2025
+ 12:29:42 +0000
+Received: from AM0PR02CA0216.eurprd02.prod.outlook.com (2603:10a6:20b:28f::23)
+ by LO9P123MB7884.GBRP123.PROD.OUTLOOK.COM (2603:10a6:600:3e6::10) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9228.14; Sat, 18 Oct
+ 2025 12:29:41 +0000
+Received: from AMS1EPF00000048.eurprd04.prod.outlook.com
+ (2603:10a6:20b:28f:cafe::ce) by AM0PR02CA0216.outlook.office365.com
+ (2603:10a6:20b:28f::23) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.20.9228.13 via Frontend Transport; Sat,
+ 18 Oct 2025 12:29:41 +0000
+Authentication-Results: spf=pass (sender IP is 57.103.79.69)
+ smtp.mailfrom=icloud.com; dkim=pass (signature was verified)
+ header.d=icloud.com;dmarc=pass action=none
+ header.from=icloud.com;compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of icloud.com designates
+ 57.103.79.69 as permitted sender) receiver=protection.outlook.com;
+ client-ip=57.103.79.69; helo=outbound.st.icloud.com; pr=C
+Received: from outbound.st.icloud.com (57.103.79.69) by
+ AMS1EPF00000048.mail.protection.outlook.com (10.167.16.132) with Microsoft
+ SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9253.7
+ via Frontend Transport; Sat, 18 Oct 2025 12:29:41 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:4F26574E06D7A8B0E11D9B21ED97CD163D71936B75B7B433C9EE7DA7C147DCCB;UpperCasedChecksum:5E23A6E9B8E88C049F0097DA10DF3B80748688F78B479B3A17CEC2856CF79891;SizeAsReceived:2907;Count:18
+Received: from outbound.st.icloud.com (unknown [127.0.0.2])
+	by p00-icloudmta-asmtp-us-east-1a-10-percent-0 (Postfix) with ESMTPS id 5C59F1800545;
+	Sat, 18 Oct 2025 12:29:37 +0000 (UTC)
+Dkim-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=icloud.com; s=1a1hai; bh=CqeoAI+GkqTk3HTU0LxRPSOYGJxZC54V1AfNnVk9v1Y=; h=Content-Type:From:Mime-Version:Date:Message-Id:To:x-icloud-hme; b=tosDNrxm11Tra6Ogl6fLHJrwif8OZa6k++mHCSvkAlFYfKj4AoBX+6G7cw1LDQkWf9ohAgu5IRrhyWCwN+sPq5bqg45pM13pC894ET437KpzfKFnRrZdFb6/DLNeXFazEi1YBW46RoFXBltztM2YeGgMP59ZblAOCv8X0kknqAzYLmhdx3L4vRhn/H02cC4q9vMp7bVLCqIkTcJbyq+mvxzI8g58EZw9leWmUcFPrPni9n/B8yCSXA1QLuBGJbEU/Q2Cyoa+sQElaWiN4VvKy1SlmYXqAtEhaxqJHQwu+Wphb2ZL4tZD3LW7ZpVcEDdAZ0+Oh3t4T5h2LGtTj/+dnQ==
+Received: from smtpclient.apple (unknown [17.42.251.67])
+	by p00-icloudmta-asmtp-us-east-1a-10-percent-0 (Postfix) with ESMTPSA id 9C66418001D0;
+	Sat, 18 Oct 2025 12:29:36 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=Apple-Mail-A920B32D-0A87-4A6F-B4C8-EDE1E60F40EB
+Content-Transfer-Encoding: 7bit
+From: Maryam Zahir <yasin3mon@icloud.com>
+Date: Sat, 18 Oct 2025 13:29:35 +0100
+Message-Id: <2F39837D-8198-417C-8CBC-AD41DE23AC63@icloud.com>
+CC: Your Highness <mzahir2009@hotmail.co.uk>
+To: Your Highness <mzahir2009@hotmail.co.uk>
+X-Mailer: iPhone Mail (22G100)
+X-Proofpoint-ORIG-GUID: 4rMj-3KZ834VNP_JimRtbcW8MvtI8OMv
+X-Proofpoint-Spam-Details-Enc: AW1haW4tMjUxMDE4MDA4OSBTYWx0ZWRfXxKCkD8Y6bYX4
+ joIJkgNX6ZJcINUJ/tMYvKFeqrJZ8Obp9T/R3LL7WHLmFJa2sbEUzKUlsiQuUDxrCmxYykzCeHU
+ X96mx9/e8oYT82iuEc6MrNnQmkxMhXm3r/A3clm7zn7XvPFyrMDONHpqc3jDlL9OhD4JZcKgY8f
+ RY2lRdXXVZrAIJZ2jTacw6s3CVLqyDBAl8Ge2WeWJhSjhfIOKSEaPecvsE4R7ELZUozS3RTsrGp
+ o6BUQbLAr/SWFDCgx6wvpBadVj9zGBQ2Gjar/5xWXSWpNr50OGnBZR1wSEwJbJ6mhelU0XpuM=
+X-Proofpoint-GUID: 4rMj-3KZ834VNP_JimRtbcW8MvtI8OMv
+X-Proofpoint-Virus-Version: vendor=baseguard
+ engine=ICAP:2.0.293,Aquarius:18.0.1121,Hydra:6.1.9,FMLib:17.12.80.40
+ definitions=2025-10-18_04,2025-10-13_01,2025-03-28_01
+X-Proofpoint-Spam-Details: rule=notspam policy=default score=0 adultscore=0
+ mlxscore=0 clxscore=1015 suspectscore=0 malwarescore=0 spamscore=0
+ mlxlogscore=584 phishscore=0 bulkscore=0 classifier=spam adjust=0 reason=mlx
+ scancount=1 engine=8.22.0-2506270000 definitions=main-2510180089
+X-JNJ: AAAAAAAB+OUGA10NfQPe9/u6c9DB5/hnu2VJSbttcNAKtM9V03aKvaiJQd5kBccSsqdTGW/QPF0MYu3PYK6ivEL1pcfr+0/m7A/GRS/vNfFSKI+ATZyiX5D3QqaJ5dOagTGgPxLaLKB9hkNa96dICvD2gMb7WlFw641JN+GJG5q4PIOu5YqCM8X0eKV0e6elWYf26O2aew8N2FPwD3IrgktK0SljYduKG/Gu6oI3Tt89uexAS+UdNAsxkP1+ZEUATSv4d2UWgCNk7lZqlmWLy2+M2Wli8VPsgxNj0ODD66YOa9zek5fwiOK4SQymhq0jk3kHJk9PUdpifk6iENtUWRvTSXFrgvlgRj0eMc0TrnFaZXsJMUoYPBZXovGCx61wPw9Vo2tIQFyAUkPJrAZUqx4IcPZER+LpNsd1WYW0WHtrTI6PnwdvE6qxQc2fFIm7Qz840upI8pHiLWkR7SglkzFN1SzD2O4LQNklvSB5ss7ZzkNKdGmRnJJbKM4AvOEuNh/Prj+lGLI4BoL9YtqBruZW8cQ3yz1pbE3Xh50l+XsjzPksMT2McfDaOnsGEVBncIsfYvulXqabKgK9
+X-IncomingHeaderCount: 18
+Return-Path: yasin3mon@icloud.com
+X-MS-Exchange-Organization-ExpirationStartTime: 18 Oct 2025 12:29:41.2893
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: a2cac696-a6b5-4289-ce52-08de0e4202ec
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: AMS1EPF00000048:EE_|LO9P123MB7884:EE_|LO7P123MB8293:EE_
+X-MS-Exchange-Organization-AuthSource: AMS1EPF00000048.eurprd04.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 10/18/2025 12:24:25 PM
+X-MS-Office365-Filtering-Correlation-Id: a2cac696-a6b5-4289-ce52-08de0e4202ec
+X-MS-Exchange-EOPDirect: true
+X-Sender-IP: 57.103.79.69
+X-SID-PRA: YASIN3MON@ICLOUD.COM
+X-SID-Result: PASS
+X-MS-Exchange-Organization-SCL: 1
+X-Microsoft-Antispam: BCL:0;ARA:1444111002|461199028|22040799006|13020799006|47200799021|58200799018|10300799035|9400799040|1360799030|1370799030|1380799030|1602099012|17101999012|13082799006|4302099013|3412199025|440099028;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 18 Oct 2025 12:29:41.0559
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: a2cac696-a6b5-4289-ce52-08de0e4202ec
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: AMS1EPF00000048.eurprd04.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: LO9P123MB7884
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:00.9896036
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.9228.000
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;ex:0;auth:1;dest:I;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90010023)(91010020)(91040095)(9050020)(9100341)(944500132)(2008001181)(4810010)(4910033)(9575002)(10195002)(9320005)(120001);
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MTtHRD0xO1NDTD0z
+X-Microsoft-Antispam-Message-Info:
+	=?utf-8?B?ZHdDNE85YlVhaHNCcDVMRXpJbHB3blN5N01pZ0o0Q3N4dFQ5ZTIwamJGaU9Q?=
+ =?utf-8?B?eFAzaG4xRnJIdmNoekE2NWlMVE94ZFY0eHZicjIwSENRV3JGUDBrV3MrVFpu?=
+ =?utf-8?B?RkxZdHBCMUU0aURaYzlVcUZWa3Qxb2lPMEtIZUNiNkEvUS81SXJjbWVwWVBw?=
+ =?utf-8?B?RFRlUTJHK1ZkSkUrd1k1MytHUnd6aEV4T0hTdlVQQVhPWk9Xd29HdlMwNHly?=
+ =?utf-8?B?UWVnMEg1emVIVHI2SlJmcFJEaWtFRmdrSFdrclpjT3FIQlRqbmJ3WG04RE02?=
+ =?utf-8?B?L2hHNHNpSkp2b3ovNkZibTJXVjdzVnFYRTdMczlBQlNQRzVGdDZZL1A0TEJQ?=
+ =?utf-8?B?THFpcEY2RG9ZNkZOYmlHd1l5eTNSZXovYzZhSHplclI5YlVKOXJHY2FNenUw?=
+ =?utf-8?B?ekhheU1KNFBOWUluM2h3ZUNxaXJhRHpvT1pJdDdINVhXdnQxUWxsd0U0dXFL?=
+ =?utf-8?B?WFpQbm1WOG5GdTZUenFLMCtNeE5OOW5aeCt0T0FwMm5BZ092MkFZQVVpOXY4?=
+ =?utf-8?B?SGNxVGJQZFp1eTU2NW1tRC9VLzJzYmRLYStHVUcxZlZnaXZJZ1lTUE9VQWRE?=
+ =?utf-8?B?OHNYdzY0OXlmUmlBbjN1MmkvNFJ4L0VGWFllYUd5OGpSemRSMFJJVlJ4R3JJ?=
+ =?utf-8?B?YmlmMmlBZ09KN0hpenlydVhxdTFKWGF1R2MrN0x6WExCMjNOT1dWNFhoUE5q?=
+ =?utf-8?B?RXdUamI2WmpERW9EVlROUmZJREMzK2RBVkpieHB5Uzk5REd2NExmeVpaZUpx?=
+ =?utf-8?B?N205SlR3NE5qMjg1bU94Sm1sV2JBdW9EeUprSk9IWHZPTkhOTnhlekppbUhW?=
+ =?utf-8?B?dmtXQ3M2aWgybVRZRHdKdDZGamdQS3pmQUFaZjYvQk1Vc21xQ3hGK0J1anZy?=
+ =?utf-8?B?bmdYN3o4OWFPU00wUHhCZzhMVUpxK0g0Z0lJRGhSZlBzS1ZXUU9YYXRlSG1k?=
+ =?utf-8?B?R2o0ZitKRko4VHBUS1ZVT0NNRndyT3BHNExsZS8wZlU5MEVHT3RrcWdLdVRZ?=
+ =?utf-8?B?d1ZQQ3VsZGZhMWtISzNWYnFDTUlnY1VuSllqZnZoZVExV3hOTjR5NXdKb3Ns?=
+ =?utf-8?B?U00yUXlOVm9GMHpPTHd1dHFOWkNsd3prWEpPQTdHQjB3UXFHeE1lM2IvVVRU?=
+ =?utf-8?B?OExJUGxCc1BjTDVxU3Vma291eGdHU2RGVXNVUVJuQW0vVk1HRkRaWGpGT3J3?=
+ =?utf-8?B?dFV4YXYraVJJcWZvNFNwajI4U3NUS0JPcWtNSUJVV1lweEs0ZGFkZWd6Ungx?=
+ =?utf-8?B?L3ZCUkRDK0cyd0JsRklZalFRVEhPWGVjMlpubko2Q1dzUXRUWlgrSHkvV1Bw?=
+ =?utf-8?B?Yjc1MENPMXR1bWpCTHhabzR5TE1kWWwzQmEvRDA3MEludThhRllQUGI3Uzhk?=
+ =?utf-8?B?V2hTZGVnYmtUaE14ZFJScEpTU2NvdXA3alEzdE9lQ2w0UVM5c3JJL05DNFlP?=
+ =?utf-8?B?OXVFZDRVc0piQVhRUjNMN3VNRUY3M285K2FOeG1NZzUzdEpDdFZwZ1FISHNZ?=
+ =?utf-8?B?UWlacGh1aGI5T3RWMTVqUGhYSWx5aCtZSlpDaWEvc3ByZVE2T0FJVkViSHNn?=
+ =?utf-8?B?eVJTY2RNOW9nUWhwSVl5elpLREFyMEJRMldqNGJmaUo5M2lvdWFBM3N6bnZO?=
+ =?utf-8?B?R0NqZ1pzVTUxekdBUzVtVG1hZ1F6cnkvdVFvT2UvQmJSOU1vbmxQL1hYTnNG?=
+ =?utf-8?B?WmdGQ2h0dm9iZUErSzNleWpMNXF1dzJubUxWYTdzckxMZWpxRGZHdHp1RGVK?=
+ =?utf-8?B?VmJzUHhjMnU0NGYvQ2dLYStrU1ZReEtLb1V4ekZQZGwxOTh0NER0YlJJT1pP?=
+ =?utf-8?B?Qzg0MjZFNHJmaGE3OUR5akxXSjFDbWViWmw5cWppb3MzdkpRanF3aGdsTmJB?=
+ =?utf-8?B?RU9vcm9ycXpxcHFwajA0akI4emlXNlBCaFk5TTUwSjhGbGZzcDZmVmJoQWRF?=
+ =?utf-8?B?VDZxeXFVSnpraHdHdmdxQms4TStQUTc0MFJnY0Rjd1piczI5ei9qNUV1Z2Vn?=
+ =?utf-8?B?WEthLzNEdTFZNXBVY1dCZ0p4djlZM1hXOStDSW5ZRFBEZmlXV1ZmUTU0ZnFX?=
+ =?utf-8?B?QlRRZDk3ZEh5UHkwWG5xbFBoL24zUjQ1U0diVlBMMjdrVjlIVTdpZ3ZQSHAz?=
+ =?utf-8?B?cFp0OWVNOThsalhmbi9tRUFqNnoxUlp3UEZneEpvRTc3NnhoMnlGbFhVOVZt?=
+ =?utf-8?B?MjJPNVNUczk4Ty8xakpQWWFmZHlQK2MwdjVRUVVHUUtUM1ZBOFNaY0xHS0Zt?=
+ =?utf-8?B?VmJTUWlXZnR4REhZRzR6aFBVWGNzdGk1c1pvQjY3MUdiUWJybVVYNzl1WitG?=
+ =?utf-8?B?R3hYVzVCRzUvYW4yQ0Q4SXkrazUrQWxTcHlJVCtyUnVpMG9lTVVqUE9SZlNU?=
+ =?utf-8?B?OG03SmhsdjNrUkNqZUJOSXZXRWRjVGlOODJMZHdkZURuSVpQaUMzNzM5aXZy?=
+ =?utf-8?B?RWFsOFRmQnBiUEVwUVZHeFJxb2ZldzdiaXVPMGlBUm1ZajdpQmhjZThnQTlY?=
+ =?utf-8?B?dkVmRWtQWU8ra3VGYWtPcnFLTjNJQmEyNFh1SjNVNXJBPT0=?=
+MIME-Version: 1.0
+
+--Apple-Mail-A920B32D-0A87-4A6F-B4C8-EDE1E60F40EB
+Content-Type: text/html;
+	charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"></=
+head><body dir=3D"auto"><div dir=3D"ltr">
+
+
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1">
+  <title>Marz Collection | Elegant Abayas</title>
+  <meta name=3D"description" content=3D"Marz Collection =E2=80=94 Elegant, =
+modern, and modest abayas for every occasion.">
+  <link rel=3D"stylesheet" href=3D"styles.css">
+
+
+
+  <header class=3D"site-header">
+    <div class=3D"container header-inner">
+      <div class=3D"brand">
+        <img src=3D"images/logo.png" alt=3D"Marz Collection Logo" class=3D"=
+logo" data-unique-identifier=3D"">
+        <h1><a href=3D"#">Marz Collection</a></h1>
+      </div>
+      <nav class=3D"nav">
+        <a href=3D"#collections">Collections</a>
+        <a href=3D"#about">About</a>
+        <a href=3D"#contact">Contact</a>
+      </nav>
+      <a class=3D"cta" href=3D"https://wa.me/1234567890?text=3DHi%20Marz%20=
+Collection%2C%20I%27d%20like%20to%20order%20an%20abaya" target=3D"_blank">O=
+rder via WhatsApp</a>
+      <button class=3D"mobile-menu-btn" id=3D"mobileMenuBtn">=E2=98=B0</but=
+ton>
+    </div>
+  </header>
+
+  <main>
+    <section class=3D"hero">
+      <div class=3D"container hero-inner">
+        <div class=3D"hero-text">
+          <h2>Grace in Every Thread</h2>
+          <p>Discover elegant abayas that combine tradition with timeless s=
+tyle =E2=80=94 only at Marz Collection.</p>
+          <div class=3D"hero-actions">
+            <a class=3D"btn" href=3D"#collections">Shop Now</a>
+            <a class=3D"btn hollow" href=3D"#contact">Contact Us</a>
+          </div>
+        </div>
+        <div class=3D"hero-image">
+          <img src=3D"images/hero.jpg" alt=3D"Model wearing abaya" data-uni=
+que-identifier=3D"">
+        </div>
+      </div>
+    </section>
+
+    <section id=3D"collections" class=3D"collections container">
+      <h3>Our Collections</h3>
+      <p class=3D"lead">Explore our latest designs and message us to place =
+your order.</p>
+
+      <div class=3D"product-grid" id=3D"productGrid">
+        <!-- Product cards will load from script.js -->
+      </div>
+    </section>
+
+    <section id=3D"about" class=3D"about container">
+      <h3>About Marz Collection</h3>
+      <p>Marz Collection was founded with a vision to bring modesty and ele=
+gance together. Every abaya is crafted from premium fabrics and finished wi=
+th care to make you feel confident and graceful.</p>
+      <ul>
+        <li>=E2=9C=A8 Custom orders available</li>
+        <li>=F0=9F=8C=8D Worldwide shipping</li>
+        <li>=F0=9F=92=AC Quick responses on WhatsApp</li>
+      </ul>
+    </section>
+
+    <section id=3D"contact" class=3D"contact container">
+      <h3>Contact Us</h3>
+      <p>For orders or inquiries, reach us on WhatsApp or send a message be=
+low.</p>
+      <form action=3D"https://formspree.io/f/your-form-id" method=3D"POST" =
+class=3D"contact-form">
+        <input type=3D"text" name=3D"name" placeholder=3D"Your Name" requir=
+ed=3D"">
+        <input type=3D"email" name=3D"email" placeholder=3D"Your Email" req=
+uired=3D"">
+        <textarea name=3D"message" rows=3D"5" placeholder=3D"Your Message">=
+</textarea>
+        <button type=3D"submit" class=3D"btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class=3D"footer">
+    <p>=C2=A9 <span id=3D"year"></span> Marz Collection =E2=80=94 All right=
+s reserved.</p>
+  </footer>
+
+ =20
+
+
+</div><br id=3D"lineBreakAtBeginningOfSignature"><div dir=3D"ltr">Sent from=
+ my iPhone</div></body></html>=
+
+--Apple-Mail-A920B32D-0A87-4A6F-B4C8-EDE1E60F40EB--
